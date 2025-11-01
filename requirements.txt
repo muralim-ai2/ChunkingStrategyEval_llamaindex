@@ -1,0 +1,34 @@
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-multipart==0.0.6
+
+# LlamaIndex Core
+llama-index==0.10.11
+llama-index-core==0.10.11
+
+# AWS Services
+boto3==1.34.34
+botocore==1.34.34
+
+# LlamaIndex AWS Integrations
+llama-index-embeddings-bedrock==0.1.1
+llama-index-llms-bedrock==0.1.4
+llama-index-vector-stores-opensearch==0.2.0
+
+# OpenSearch
+opensearch-py==2.4.2
+requests-aws4auth==1.2.3
+
+# PDF Processing
+PyPDF2==3.0.1
+pypdf==3.17.4
+
+# Document Processing
+python-dotenv==1.0.0
+
+# Additional utilities
+httpx==0.26.0
+aiofiles==23.2.1
